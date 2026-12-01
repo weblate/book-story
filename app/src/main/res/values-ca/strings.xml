@@ -326,4 +326,22 @@
     <string name="edit_content_desc">Editar</string>
     <string name="show_more_content_desc">Mostra\'n més</string>
     <string name="show_less_content_desc">Mostra\'n menys</string>
+    <string name="credits_contribution">Contribució</string>
+    <string name="start_done_desc">S\'ha completat la configuració.</string>
+    <string name="today">Avui</string>
+    <string name="yesterday">Ahir</string>
+    <string name="crash_title">Ups! L\'aplicació ha fallat.</string>
+    <string name="crash_description">Si us plau, informa d\'aquest missatge de fallada de la manera més convenient per a tu.</string>
+    <string name="continue_reading_content_desc">Continuar llegint</string>
+    <string name="go_back_content_desc">Tornar enrere</string>
+    <string name="cover_image_content_desc">Imatge de portada</string>
+    <string name="open_reader_settings_content_desc">Configuració del lector</string>
+    <string name="file_icon_content_desc">Fitxer</string>
+    <string name="sort_order_content_desc">Ordre d\'arranjament</string>
+    <string name="checkbox_content_desc">Casella de selecció</string>
+    <string name="select_all_files_content_desc">Selecciona tots els fitxers</string>
+    <string name="select_all_books_content_desc">Selecciona tots els llibres</string>
+    <string name="exit_search_content_desc">Surt de la cerca</string>
+    <string name="delete_whole_history_content_desc">Esborra tot l\'historial</string>
+    <string name="move_books_content_desc">Mou els llibres seleccionats</string>
 </resources>
