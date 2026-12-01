@@ -178,7 +178,7 @@
     <string name="library_content_desc">Sua biblioteca</string>
     <string name="history_content_desc">Histórico de leitura</string>
     <string name="browse_content_desc">Adicionar livros</string>
-    <string name="no_chapters">Sem capítulos</string>
+    <string name="no_chapters">Sem capítulo atual</string>
     <string name="reading_speed_reader_settings">Velocidade de leitura</string>
     <string name="screen_orientation_locked_portrait">Vertical travado</string>
     <string name="screen_orientation_locked_landscape">Horizontal travado</string>
@@ -260,7 +260,7 @@
     <string name="start_welcome_desc">Para um mundo onde as palavras encantam, ensinam e conduzem a aventuras incríveis! Vamos preparar algumas coisas!</string>
     <string name="clear_selected_items_content_desc">Limpar itens selecionados</string>
     <string name="green2_theme">Io</string>
-    <string name="green_gray_theme">Enceladus</string>
+    <string name="green_gray_theme">Encélado</string>
     <string name="checkpoint_forward_content_desc">Avançar ponto-salvo</string>
     <string name="cover_image_not_found_content_desc">Imagem da capa não encontrada</string>
     <string name="credits_updates">Gerenciamento dos novos updates</string>
@@ -289,7 +289,7 @@
     <string name="font_thickness_extra_light">Ultra leve</string>
     <string name="font_thickness_light">Leve</string>
     <string name="progress_count_percentage">Porcentagem</string>
-    <string name="progress_count_quantity">Quantidade</string>
+    <string name="progress_count_quantity">Parágrafos</string>
     <string name="path_changed">O caminho do arquivo foi alterado com sucesso.</string>
     <string name="expand_content_desc">Expandir</string>
     <string name="collapse_content_desc">Colapsar</string>
@@ -346,4 +346,28 @@
     <string name="horizontal_limiter_ruler_option">Régua horizontal</string>
     <string name="horizontal_limiter_ruler_thickness_option">Espessura da régua</string>
     <string name="horizontal_limiter_dimming_option">Escurecimento</string>
+    <string name="error_empty_file">Arquivos parecem estarem vazios. Por favor verifique seu conteúdo.</string>
+    <string name="error_could_not_validate">Não pôde validar o conteúdo de um livro. Por favor tente novamente e verifique o arquivo. (%1$s)</string>
+    <string name="error_could_not_parse_file">Não pôde analisar o arquivo. (%1$s)</string>
+    <string name="error_could_not_save_file">Não pôde salvar o arquivo. (%1$s)</string>
+    <string name="error_could_not_get_chapters">Não conseguiu pegar uma lista de capítulos. (%1$s)</string>
+    <string name="error_wrong_file_format">Formato de arquivo errado. Tenha certeza de que o formato de arquivo corresponde aos formatos de arquivo suportados.</string>
+    <string name="error_could_not_access_file">Não pôde acessar o arquivo. Por favor verifique se isso existe e todas as permissões requeridas estão garantidas.</string>
+    <string name="retry">Tente novamente</string>
+    <string name="headers_reader_settings">Cabeçalho</string>
+    <string name="bold_font_thickness_option">Espessura da fonte em negrito</string>
+    <string name="show_link_urls_option">Mostrar URLs de links</string>
+    <string name="images_original_size_option">Tamanho original</string>
+    <string name="images_original_size_option_desc">Exibir imagens no tamanho original</string>
+    <string name="paged_direction_option">Direção de chamada</string>
+    <string name="layout_continuous">Contínuo</string>
+    <string name="layout_paged">Paginada</string>
+    <string name="progress_count_characters">Caracteres</string>
+    <string name="paged_direction_left_to_right">Propriedades de direção paginada</string>
+    <string name="paged_direction_right_to_left">Direita para esquerda</string>
+    <string name="paged_direction_top_to_bottom">Topo para baixo</string>
+    <string name="paged_direction_bottom_to_top">Baixo para o topo</string>
+    <string name="continuous_layout_only_setting">Essa configuração está disponível apenas no layout de leitura Contínua.</string>
+    <string name="processing_content">Conteúdo do livro está em processamento. Isso pode levar vários minutos.</string>
+    <string name="saving_content">Conteúdo processado do livro está salvando. Isso não deve demorar mais que um minuto.</string>
 </resources>
