@@ -323,4 +323,7 @@
     <string name="search_content_desc">Cerca</string>
     <string name="clear_selected_items_content_desc">Buida els elements seleccionats</string>
     <string name="add_files_content_desc">Afegeix fitxers</string>
+    <string name="edit_content_desc">Editar</string>
+    <string name="show_more_content_desc">Mostra\'n més</string>
+    <string name="show_less_content_desc">Mostra\'n menys</string>
 </resources>
