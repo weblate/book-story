@@ -218,7 +218,7 @@
     <string name="checkpoint_forward_content_desc">Punto de control nuevo</string>
     <string name="hide_bars_on_fast_scroll_option">Ocultar barras en el desplazamiento rápido</string>
     <string name="checkpoint_back_content_desc">Volver al punto de control</string>
-    <string name="no_chapters">Sin capítulos</string>
+    <string name="no_chapters">No hay capitulo actual</string>
     <string name="chapters">Capítulos</string>
     <string name="chapters_content_desc">Capítulos</string>
     <string name="reading_speed_reader_settings">Velocidad de lectura</string>
@@ -253,7 +253,7 @@
     <string name="bottom_bar_padding_option">Margen inferior de la barra</string>
     <string name="edit">Editar</string>
     <string name="progress_count_percentage">Porcentaje</string>
-    <string name="progress_count_quantity">Cantidad</string>
+    <string name="progress_count_quantity">Parrafos</string>
     <string name="progress_reader_settings">Progreso</string>
     <string name="images_width_option">Tamaño</string>
     <string name="progress_bar_option">Barra de progreso</string>
@@ -346,4 +346,28 @@
     <string name="horizontal_limiter_ruler_option">Regla horizontal</string>
     <string name="horizontal_limiter_ruler_thickness_option">Grosor de la regla</string>
     <string name="horizontal_limiter_dimming_option">Atenuación</string>
+    <string name="error_empty_file">El archivo parece estar vacio. Por favor revisa su contenido.</string>
+    <string name="error_could_not_validate">No se ha podido validar el contenido del libro. Por favor inténtelo de nuevo y verifique el archivo. (%1$s)</string>
+    <string name="error_could_not_parse_file">No se ha podido analizar el archivo. (%1$s)</string>
+    <string name="error_could_not_save_file">No se ha podido guardar el archivo. (%1$s)</string>
+    <string name="error_could_not_get_chapters">No se pudo obtener la lista de capítulos. (%1$s)</string>
+    <string name="error_wrong_file_format">Formato de archivo incorrecto. Asegúrese de que el formato sea una compatible con la app.</string>
+    <string name="error_could_not_access_file">No se ha podido acceder al archivo. Por favor verifique que el archivo existe y que todos los permisos necesarios hayan sido aprovados.</string>
+    <string name="retry">Reintentar</string>
+    <string name="headers_reader_settings">Cabeceras</string>
+    <string name="bold_font_thickness_option">Grosor de la fuente en negrita</string>
+    <string name="show_link_urls_option">Mostrar las URLs de los links</string>
+    <string name="images_original_size_option">Tamaño original</string>
+    <string name="images_original_size_option_desc">Mostrar imágenes en su tamaño original</string>
+    <string name="paged_direction_option">Dirección del paginado</string>
+    <string name="layout_continuous">Continuo</string>
+    <string name="layout_paged">Paginado</string>
+    <string name="progress_count_characters">Caracteres</string>
+    <string name="paged_direction_left_to_right">De izquierda a derecha</string>
+    <string name="paged_direction_right_to_left">De derecha a izquierda</string>
+    <string name="paged_direction_top_to_bottom">De arriba hacia abajo</string>
+    <string name="paged_direction_bottom_to_top">De abajo hacia arriba</string>
+    <string name="continuous_layout_only_setting">Este ajuste solo esta disponible usando la paginación continua para el lector.</string>
+    <string name="processing_content">Se esta procesando el contenido del libro. Puede que lleve algunos minutos.</string>
+    <string name="saving_content">El contenido del libro ha sido procesado y se está guardando. No debería llevar mas de un minuto.</string>
 </resources>
