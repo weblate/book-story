@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <!--
   ~ Book's Story — free and open-source Material You eBook reader.
   ~ Copyright (C) 2024-2026 Acclorite
@@ -306,4 +305,7 @@
     <string name="report">Rapporto</string>
     <string name="crash_title">Oops! L\'applicazione è andata in crash.</string>
     <string name="crash_description">Segnala questo messaggio di arresto anomalo nel modo più comodo per te.</string>
+    <string name="remove_category">Rimuovi categoria?</string>
+    <string name="remove_category_description">Quest\'azione rimuoverà questa categoria dalla Libreria ma non cancellerà i libri.</string>
+    <string name="error_field_empty">Questo campo non può essere vuoto.</string>
 </resources>
