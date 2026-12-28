@@ -361,4 +361,5 @@
     <string name="paged_direction_right_to_left">Od prawej do lewej</string>
     <string name="paged_direction_top_to_bottom">Od góry do dołu</string>
     <string name="paged_direction_bottom_to_top">Od dołu do góry</string>
+    <string name="checkpoint_forward_content_desc">Następny punkt</string>
 </resources>
