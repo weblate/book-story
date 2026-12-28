@@ -190,7 +190,7 @@
     <string name="shuffle_color_preset_content_desc">Losowo pomieszaj kolory</string>
     <string name="filter_content_desc">Filtr/przefiltruj</string>
     <string name="chapters_content_desc">Rozdziały</string>
-    <string name="no_chapters">Brak rozdziałów</string>
+    <string name="no_chapters">Brak bieżącego rozdziału</string>
     <string name="chapters">Rozdziały</string>
     <string name="history_content_desc">Historia czytania</string>
     <string name="exit_search_content_desc">Opuść wyszukiwanie</string>
@@ -224,7 +224,7 @@
     <string name="credits_design">Projekt</string>
     <string name="edit">Edytuj</string>
     <string name="ok">OK</string>
-    <string name="progress_count_quantity">Ilość</string>
+    <string name="progress_count_quantity">Akapity</string>
     <string name="progress_reader_settings">Postęp</string>
     <string name="perception_expander_thickness_option">Grubość linii</string>
     <string name="screen_orientation_option">Orientacja ekranu</string>
@@ -338,4 +338,27 @@
     <string name="green2_theme">księżyc Jowisza</string>
     <string name="start_reading">Uruchom</string>
     <string name="support_development_option">Wesprzyj rozwój aplikacji</string>
+    <string name="error_empty_file">Plik wydaje się być pusty. Proszę sprawdzić jego zawartość.</string>
+    <string name="error_wrong_file_format">Nieprawidłowy format pliku. Upewnij się, że format pliku jest zgodny z obsługiwanymi formatami.</string>
+    <string name="error_could_not_access_file">Nie udało się uzyskać dostępu do pliku. Sprawdź, czy plik istnieje i czy przyznano mu wszystkie wymagane uprawnienia.</string>
+    <string name="retry">Spróbuj ponownie</string>
+    <string name="headers_reader_settings">Nagłówki</string>
+    <string name="images_original_size_option">Oryginalny rozmiar</string>
+    <string name="images_original_size_option_desc">Wyświetlaj obrazy w ich oryginalnym rozmiarze</string>
+    <string name="paged_direction_option">Kierunek przewijania</string>
+    <string name="layout_continuous">Ciągły</string>
+    <string name="layout_paged">Stronami</string>
+    <string name="continuous_layout_only_setting">To ustawienie jest dostępne wyłącznie w układzie czytnika ciągłego.</string>
+    <string name="processing_content">Treść książki jest właśnie przetwarzana. Może to potrwać nawet kilka minut.</string>
+    <string name="saving_content">Trwa przetwarzanie treści książki. Nie powinno to zająć więcej niż minutę.</string>
+    <string name="error_could_not_validate">Nie udało się zweryfikować zawartości książki. Spróbuj ponownie i sprawdź plik. (%1$s)</string>
+    <string name="error_could_not_parse_file">Nie udało się przetworzyć pliku. (%1$s)</string>
+    <string name="error_could_not_save_file">Nie udało się zapisać pliku. (%1$s)</string>
+    <string name="error_could_not_get_chapters">Nie udało się pobrać listy rozdziałów. (%1$s)</string>
+    <string name="bold_font_thickness_option">Stopień pogrubienia czcionki</string>
+    <string name="show_link_urls_option">Wyświetlaj pełne adresy URL</string>
+    <string name="paged_direction_left_to_right">Od lewej do prawej</string>
+    <string name="paged_direction_right_to_left">Od prawej do lewej</string>
+    <string name="paged_direction_top_to_bottom">Od góry do dołu</string>
+    <string name="paged_direction_bottom_to_top">Od dołu do góry</string>
 </resources>
